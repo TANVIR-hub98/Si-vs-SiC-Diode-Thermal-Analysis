@@ -11,7 +11,7 @@ for 4H-SiC. The relative change is smaller for 4H-SiC.
 
 **Limitations:** Ideal diode model; series resistance and leakage
 mechanisms are not included. The 300 K voltages are assumed values. alrunawaaSimulationmulation Resuvs
-![Si vs SiC Thermal Comparison](download.png)
+![graph](iv_comparison.png)
 
 ## 🛠️ Tools Used
 - **Python 3** (NumPy, Matplotlib)
